@@ -134,6 +134,7 @@ flowchart TB
 
 | | |
 |---|---|
+| ![Главная](screenshots/04-dashboard.jpeg) | ![Календарь](screenshots/05-calendar.jpeg) |
 | ![Настройки](screenshots/01-settings.jpeg) | ![Отчёты](screenshots/02-reports.jpeg) |
 | ![Приложение](screenshots/03-app-page.jpeg) | |
 
